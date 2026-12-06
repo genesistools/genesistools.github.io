@@ -1,0 +1,1 @@
+:root{--panel:#fff;--text:#1f2328;--line:#e3e6ea;--muted:#6a7280;--accent:#2f6fb0;--accent-soft:#e6eefc;--hover:#eef3fb}*{box-sizing:border-box}html,body,#app{height:100%;margin:0}body{background:var(--panel);color:var(--text);font:13px/1.35 Segoe UI,Segoe UI Historic,system-ui,sans-serif;overflow:hidden}

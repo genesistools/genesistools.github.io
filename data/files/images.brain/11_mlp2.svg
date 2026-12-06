@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="340" viewBox="237 560 206 170"><style>
+text{font-family:Helvetica,Arial,sans-serif}
+.ts{font-size:18px;fill:#444441}
+.th{font-size:21px;font-weight:500;fill:#2C2C2A}
+.arr{stroke:#5F5E5A;stroke-width:2.5;fill:none}
+.c-gray,.c-gray>rect,.c-gray>circle{fill:#F1EFE8;stroke:#5F5E5A}
+.c-purple,.c-purple>rect{fill:#EEEDFE;stroke:#534AB7}
+.c-teal,.c-teal>rect,.c-teal>circle{fill:#E1F5EE;stroke:#0F6E56}
+.c-coral,.c-coral>rect{fill:#FAECE7;stroke:#993C1D}
+.c-gray>text{fill:#444441}.c-coral>text{fill:#712B13}
+</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text class="ts" x="249" y="582">MLP-2</text><text class="ts" x="431" y="582" text-anchor="end">x += W₂ σ(h)</text>
+<line x1="293" y1="598" x2="293" y2="703" stroke="#73726c" stroke-width="1.5"/>
+<g class="c-teal"><rect x="293" y="602" width="15" height="7" rx="1" stroke-width="1.5"/><rect x="293" y="622" width="4" height="7" rx="1" stroke-width="1.5"/><rect x="293" y="642" width="20" height="7" rx="1" stroke-width="1.5"/><rect x="293" y="662" width="7" height="7" rx="1" stroke-width="1.5"/><rect x="293" y="682" width="10" height="7" rx="1" stroke-width="1.5"/></g>
+<polygon points="327,602 387,624 387,680 327,702" fill="none" stroke="#73726c" stroke-width="1.5"/>
+<line class="arr" x1="389" y1="652" x2="405" y2="652" marker-end="url(#arrow)"/>
+<rect class="c-gray" x="407" y="624" width="12" height="56" rx="2" stroke-width="1.5"/>
+<text class="ts" x="299" y="716" text-anchor="middle">σ(h)</text><text class="ts" x="357" y="716" text-anchor="middle">W₂</text><text class="ts" x="413" y="716" text-anchor="middle">x</text></svg>
