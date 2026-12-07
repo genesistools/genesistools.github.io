@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+    <meta charset="utf-8" />
+    <title>GenesisTools.Core</title>
+    <!-- Хост общей библиотеки для сайта: страница сайта открывает её в скрытом фрейме (того же сайта) и зовёт
+         функции библиотеки напрямую: frame.contentWindow.DotNet.invokeMethod('GenesisTools.Wasm', …).
+         База относительная — сайт живёт и в подпапке (dotnet/), и под путём (/genesis/). -->
+    <base href="./" />
+    <script type="importmap">{
+  "imports": {
+    "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.w3qd1tpl0e.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.gby5obz4rs.js",
+    "./_framework/dotnet.native.js": "./_framework/dotnet.native.b5ac8v77vv.js",
+    "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.v06hirbjsv.js"
+  },
+  "scopes": {},
+  "integrity": {
+    "./_framework/blazor.webassembly.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
+    "./_framework/blazor.webassembly.w3qd1tpl0e.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
+    "./_framework/dotnet.gby5obz4rs.js": "sha256-BG+cy6UnIB3IhgI0cPtWmyzbu/RpXc8TjfrGbO37qCU=",
+    "./_framework/dotnet.js": "sha256-BG+cy6UnIB3IhgI0cPtWmyzbu/RpXc8TjfrGbO37qCU=",
+    "./_framework/dotnet.native.b5ac8v77vv.js": "sha256-oS2Y7kQJ3Zv5ybOVZISh/6sStIZwtz+5xNh3k2okF6s=",
+    "./_framework/dotnet.native.js": "sha256-oS2Y7kQJ3Zv5ybOVZISh/6sStIZwtz+5xNh3k2okF6s=",
+    "./_framework/dotnet.runtime.js": "sha256-QbnqrZGHtGq7wudS17/AYEPpH9JkphrsyVllD6JHmds=",
+    "./_framework/dotnet.runtime.v06hirbjsv.js": "sha256-QbnqrZGHtGq7wudS17/AYEPpH9JkphrsyVllD6JHmds="
+  }
+}</script>
+</head>
+<body>
+    <script src="_framework/blazor.webassembly.w3qd1tpl0e.js" autostart="false"></script>
+    <script>
+      // Готово — когда сборка библиотеки отвечает на вызов: при холодном запуске Blazor.start() может закончиться
+      // раньше, чем сборка зарегистрирована для вызовов («There is no loaded assembly …»)
+      window.gtCore = Blazor.start().then(async () => {
+        for (let i = 0; i < 400; i++) {
+          try { DotNet.invokeMethod('GenesisTools.Wasm', 'Ping'); break } catch (e) { await new Promise((r) => setTimeout(r, 25)) }
+        }
+        window.gtCoreReady = true
+        try { parent.postMessage({ type: 'gt-core-ready' }, '*') } catch (e) { /* без родителя — проба */ }
+      })
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="340" viewBox="0 0 206 170"><style>
+text{font-family:Helvetica,Arial,sans-serif}
+.ts{font-size:18px;fill:#444441}
+.th{font-size:21px;font-weight:500;fill:#2C2C2A}
+.arr{stroke:#5F5E5A;stroke-width:2.5;fill:none}
+.c-gray,.c-gray>rect,.c-gray>circle{fill:#F1EFE8;stroke:#5F5E5A}
+.c-purple,.c-purple>rect{fill:#EEEDFE;stroke:#534AB7}
+.c-teal,.c-teal>rect,.c-teal>circle{fill:#E1F5EE;stroke:#0F6E56}
+.c-coral,.c-coral>rect{fill:#FAECE7;stroke:#993C1D}
+.c-gray>text{fill:#444441}.c-coral>text{fill:#712B13}
+</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><text class="ts" x="12" y="24">x += W<tspan dy="4">O</tspan><tspan dy="-4"> z</tspan></text>
+<line x1="8" y1="73.5" x2="200" y2="73.5" stroke="#AFA9EC" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="8" y1="109.5" x2="200" y2="109.5" stroke="#AFA9EC" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect class="c-purple" x="12" y="46" width="8" height="7" rx="1" stroke-width="1.5" opacity="0.4"/>
+<rect class="c-purple" x="66" y="46" width="5" height="7" rx="1" stroke-width="1.5" opacity="0.4"/>
+<rect class="c-purple" x="30" y="58" width="6" height="7" rx="1" stroke-width="1.5" opacity="0.4"/>
+<rect class="c-purple" x="12" y="70" width="14" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-purple" x="30" y="70" width="14" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-purple" x="48" y="70" width="14" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-purple" x="66" y="70" width="14" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-purple" x="48" y="82" width="9" height="7" rx="1" stroke-width="1.5" opacity="0.4"/>
+<rect class="c-purple" x="12" y="94" width="5" height="7" rx="1" stroke-width="1.5" opacity="0.4"/>
+<rect class="c-purple" x="66" y="94" width="7" height="7" rx="1" stroke-width="1.5" opacity="0.4"/>
+<rect class="c-purple" x="12" y="106" width="14" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-purple" x="30" y="106" width="14" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-purple" x="48" y="106" width="14" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-purple" x="66" y="106" width="14" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-purple" x="30" y="118" width="8" height="7" rx="1" stroke-width="1.5" opacity="0.4"/>
+<rect class="c-purple" x="48" y="130" width="6" height="7" rx="1" stroke-width="1.5" opacity="0.4"/>
+<rect class="c-purple" x="66" y="130" width="4" height="7" rx="1" stroke-width="1.5" opacity="0.4"/>
+<line class="arr" x1="84" y1="92" x2="100" y2="92" marker-end="url(#arrow)"/>
+<rect x="104" y="40" width="32" height="104" rx="2" fill="#FFFFFF" fill-opacity="0.85" stroke="#73726c" stroke-width="1.5"/>
+<line class="arr" x1="140" y1="92" x2="156" y2="92" marker-end="url(#arrow)"/>
+<line x1="162" y1="42" x2="162" y2="141" stroke="#73726c" stroke-width="1.5"/>
+<rect class="c-gray" x="162" y="46" width="3" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="162" y="58" width="2" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="162" y="70" width="34" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="162" y="82" width="3" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="162" y="94" width="3" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="162" y="106" width="34" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="162" y="118" width="2" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="162" y="130" width="2" height="7" rx="1" stroke-width="1.5"/>
+<text class="ts" x="46" y="162" text-anchor="middle">z₁ … z<tspan dy="4">H</tspan></text><text class="ts" x="120" y="162" text-anchor="middle">W<tspan dy="4">O</tspan></text><text class="ts" x="176" y="162" text-anchor="middle">x</text></svg>

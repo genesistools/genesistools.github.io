@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="340" viewBox="0 0 206 170"><style>
+text{font-family:Helvetica,Arial,sans-serif}
+.ts{font-size:18px;fill:#444441}
+.th{font-size:21px;font-weight:500;fill:#2C2C2A}
+.arr{stroke:#5F5E5A;stroke-width:2.5;fill:none}
+.c-gray,.c-gray>rect,.c-gray>circle{fill:#F1EFE8;stroke:#5F5E5A}
+.c-purple,.c-purple>rect{fill:#EEEDFE;stroke:#534AB7}
+.c-teal,.c-teal>rect,.c-teal>circle{fill:#E1F5EE;stroke:#0F6E56}
+.c-coral,.c-coral>rect{fill:#FAECE7;stroke:#993C1D}
+.c-gray>text{fill:#444441}.c-coral>text{fill:#712B13}
+</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><text class="ts" x="12" y="24">MLP-1</text><text class="ts" x="194" y="24" text-anchor="end">h = W₁x + b</text>
+<rect class="c-gray" x="12" y="66" width="12" height="56" rx="2" stroke-width="1.5"/>
+<line class="arr" x1="28" y1="94" x2="42" y2="94" marker-end="url(#arrow)"/>
+<rect class="c-gray" x="46" y="44" width="60" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="46" y="54" width="60" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="46" y="64" width="60" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="46" y="74" width="60" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="46" y="84" width="60" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="46" y="94" width="60" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="46" y="104" width="60" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="46" y="114" width="60" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="46" y="124" width="60" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-gray" x="46" y="134" width="60" height="7" rx="1" stroke-width="1.5"/>
+<line class="arr" x1="110" y1="94" x2="128" y2="94" marker-end="url(#arrow)"/>
+<line x1="158" y1="40" x2="158" y2="145" stroke="#73726c" stroke-width="1.5"/>
+<rect class="c-teal" x="158" y="44" width="6" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="150" y="54" width="8" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="158" y="64" width="30" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="148" y="74" width="10" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="158" y="84" width="4" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="153" y="94" width="5" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="158" y="104" width="32" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="151" y="114" width="7" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="158" y="124" width="5" height="7" rx="1" stroke-width="1.5"/>
+<rect class="c-teal" x="155" y="134" width="3" height="7" rx="1" stroke-width="1.5"/>
+<text class="ts" x="18" y="162" text-anchor="middle">x</text><text class="ts" x="76" y="162" text-anchor="middle">W₁ (keys)</text><text class="ts" x="158" y="162" text-anchor="middle">h</text></svg>

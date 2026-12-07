@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="340" viewBox="454 20 206 170"><style>
+text{font-family:Helvetica,Arial,sans-serif}
+.ts{font-size:18px;fill:#444441}
+.th{font-size:21px;font-weight:500;fill:#2C2C2A}
+.arr{stroke:#5F5E5A;stroke-width:2.5;fill:none}
+.c-gray,.c-gray>rect,.c-gray>circle{fill:#F1EFE8;stroke:#5F5E5A}
+.c-purple,.c-purple>rect{fill:#EEEDFE;stroke:#534AB7}
+.c-teal,.c-teal>rect,.c-teal>circle{fill:#E1F5EE;stroke:#0F6E56}
+.c-coral,.c-coral>rect{fill:#FAECE7;stroke:#993C1D}
+.c-gray>text{fill:#444441}.c-coral>text{fill:#712B13}
+</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text class="ts" x="466" y="42">q = W<tspan dy="4">Q</tspan><tspan dy="-4"> x</tspan></text>
+<rect class="c-gray" x="494" y="80" width="12" height="64" rx="2" stroke-width="1.5"/>
+<line class="arr" x1="508" y1="112" x2="522" y2="112" marker-end="url(#arrow)"/>
+<polygon points="524,80 584,100 584,124 524,144" fill="none" stroke="#73726c" stroke-width="1.5"/>
+<line class="arr" x1="586" y1="112" x2="602" y2="112" marker-end="url(#arrow)"/>
+<rect class="c-purple" x="604" y="100" width="12" height="24" rx="2" stroke-width="1.5"/>
+<text class="ts" x="500" y="176" text-anchor="middle">x</text><text class="ts" x="554" y="176" text-anchor="middle">W<tspan dy="4">Q</tspan></text><text class="ts" x="610" y="176" text-anchor="middle">q</text></svg>
